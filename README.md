@@ -54,12 +54,12 @@
 
 # Используемые инструменты
 
-SQL
-SQLite
-Python: pandas, matplotlib, seaborn
-Power BI
-Jupyter Notebook
-Git, GitHub
+1. SQL
+2. SQLite
+3. Python: pandas, matplotlib, seaborn
+4. Power BI
+5. Jupyter Notebook
+6. Git, GitHub
 
 # Данные
 
@@ -67,18 +67,18 @@ Git, GitHub
 
 # Структура репозитория
 
-notebooks/ — загрузка и анализ данных.
-sql/ — SQL-запросы.
-reports/ — результаты анализа и дашборд Power BI.
-reports/figures/ — визуализации.
-requirements.txt — зависимости проекта.
+1. notebooks/ — загрузка и анализ данных.
+2. sql/ — SQL-запросы.
+3. reports/ — результаты анализа и дашборд Power BI.
+4. reports/figures/ — визуализации.
+5. requirements.txt — зависимости проекта.
 
 # Как воспроизвести проект
 
-Клонировать репозиторий.
-Скачать датасет с Kaggle.
-Поместить CSV-файлы в data/raw/.
-Установить зависимости: pip install -r requirements.txt.
-Выполнить ноутбук 01_load_data.ipynb.
-Выполнить ноутбук 02_analysis.ipynb.
-Открыть дашборд в Power BI и при необходимости изменить пути к CSV-файлам.
+1. Клонировать репозиторий
+2. Скачать датасет с Kaggle
+3. Поместить CSV-файлы в data/raw/
+4. Установить зависимости: pip install -r requirements.txt
+5. Выполнить ноутбук 01_load_data.ipynb
+6. Выполнить ноутбук 02_analysis.ipynb
+7. Открыть дашборд в Power BI и при необходимости изменить пути к CSV-файлам
