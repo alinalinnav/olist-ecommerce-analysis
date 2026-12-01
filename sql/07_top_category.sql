@@ -1,4 +1,4 @@
-SELECT COALESCE(t.product_category_name, t.product_category_name_english) AS category,
+SELECT COALESCE(t.product_category_name_english, t.product_category_name) AS category,
        COUNT(DISTINCT oi.order_id) AS orders,
        ROUND(SUM(oi.price), 2) AS revenue
 FROM order_items oi
